@@ -9,5 +9,5 @@ I build robots, software, and systems that bring ideas to life.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="skills-dark.svg">
-  <img src="skills-light.svg" alt="Anaconda, Arduino, Bash, Blender, C, C#, C++, CMake, CSS, Django, Electron, Express, Figma, Flask, Git, GitHub, HTML, IntelliJ IDEA, Java, JavaScript, jQuery, LaTeX, MongoDB, MySQL, Next.js, Node.js, PostgreSQL, PowerShell, Python, React, SQLite, scikit-learn, Three.js, TypeScript, Vercel, Vite, Vue" width="100%">
+  <img src="skills-light.svg" alt="Anaconda, Arduino, Bash, Blender, C, C#, C++, CMake, CSS, Django, Electron, Express, Figma, Flask, Git, GitHub, HTML, IntelliJ IDEA, Java, JavaScript, jQuery, LaTeX, MongoDB, MySQL, Next.js, Node.js, PostgreSQL, PowerShell, Python, React, Rust, SQLite, scikit-learn, Three.js, TypeScript, Vercel, Vite, Vue" width="100%">
 </picture>
